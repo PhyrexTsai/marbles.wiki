@@ -10,7 +10,7 @@ Marbles is an IBM Chaincode example about simple transaction between two parties
 
 ## Bluemix Dashboard
 
-- Bluemix will fork this project from github than clone to its project bucket named (https://hub.jazz.net/)[https://hub.jazz.net/]  
+- Bluemix will fork this project from github than clone to its project bucket named [https://hub.jazz.net/](https://hub.jazz.net/)  
 - Bluemix dashboard will show all the project your created, and you can click in to see more detail.  
 - Project overview  
     - [https://hub.jazz.net/project/blockchaincode/marbles-blockchaincode-001/overview](https://hub.jazz.net/project/blockchaincode/marbles-blockchaincode-001/overview)
