@@ -15,6 +15,7 @@ Marbles is an IBM Chaincode example about simple transaction between two parties
 - Project overview  
     - [https://hub.jazz.net/project/blockchaincode/marbles-blockchaincode-001/overview](https://hub.jazz.net/project/blockchaincode/marbles-blockchaincode-001/overview)
 - Edit code
+    - Bluemix provide online editor, it use github to control the code version.
     - [https://hub.jazz.net/project/blockchaincode/marbles-blockchaincode-001/code](https://hub.jazz.net/project/blockchaincode/marbles-blockchaincode-001/code)
 - Build & Deploy
     - Use pipeline to handle the project deploy process.  
