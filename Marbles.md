@@ -21,5 +21,28 @@ Marbles is an IBM Chaincode example about simple transaction between two parties
     - Use pipeline to handle the project deploy process.  
     - [https://hub.jazz.net/pipeline/blockchaincode/marbles-blockchaincode-001](https://hub.jazz.net/pipeline/blockchaincode/marbles-blockchaincode-001)
 
+## About marbles project
+
+### public
+- [marbles/public](https://github.com/IBM-Blockchain/marbles/tree/master/public)
+
+#### Part1
+
+#### Part2
+
+### routes
+- [marbles/routes](https://github.com/IBM-Blockchain/marbles/tree/master/routes)
+
+### scss
+- CSS file, handle the style of the website.
+- [marbles/scss](https://github.com/IBM-Blockchain/marbles/tree/master/scss)
+
+### utils
+- [marbles/utils](https://github.com/IBM-Blockchain/marbles/tree/master/utils)
+
+### views
+- [marbles/views](https://github.com/IBM-Blockchain/marbles/tree/master/views) 
+- Handle all the views on this website.
+
 ## Reference
 [https://github.com/IBM-Blockchain/marbles](https://github.com/IBM-Blockchain/marbles)
