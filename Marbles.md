@@ -35,6 +35,7 @@ Marbles is an IBM Chaincode example about simple transaction between two parties
 - use `chaincode.<method>` to call chaincode, reference : [https://github.com/IBM-Blockchain/learn-chaincode](https://github.com/IBM-Blockchain/learn-chaincode)
 
 ### routes
+- Setup routes of this site.
 - [marbles/routes](https://github.com/IBM-Blockchain/marbles/tree/master/routes)
 
 ### scss
