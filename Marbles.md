@@ -42,7 +42,9 @@ Marbles is an IBM Chaincode example about simple transaction between two parties
 - [marbles/scss](https://github.com/IBM-Blockchain/marbles/tree/master/scss)
 
 ### utils
+- Use websocket to create connection.
 - [marbles/utils](https://github.com/IBM-Blockchain/marbles/tree/master/utils)
+
 
 ### views
 - [marbles/views](https://github.com/IBM-Blockchain/marbles/tree/master/views) 
