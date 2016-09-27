@@ -27,8 +27,12 @@ Marbles is an IBM Chaincode example about simple transaction between two parties
 - [marbles/public](https://github.com/IBM-Blockchain/marbles/tree/master/public)
 
 #### Part1
+- [https://github.com/PhyrexTsai/marbles/blob/master/utils/ws_part1.js](https://github.com/PhyrexTsai/marbles/blob/master/utils/ws_part1.js)
+- use `chaincode.<method>` to call chaincode
 
 #### Part2
+- [https://github.com/PhyrexTsai/marbles/blob/master/utils/ws_part2.js](https://github.com/PhyrexTsai/marbles/blob/master/utils/ws_part2.js)
+- use `chaincode.<method>` to call chaincode
 
 ### routes
 - [marbles/routes](https://github.com/IBM-Blockchain/marbles/tree/master/routes)
