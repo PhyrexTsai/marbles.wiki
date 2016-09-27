@@ -28,11 +28,11 @@ Marbles is an IBM Chaincode example about simple transaction between two parties
 
 #### Part1
 - [https://github.com/PhyrexTsai/marbles/blob/master/utils/ws_part1.js](https://github.com/PhyrexTsai/marbles/blob/master/utils/ws_part1.js)
-- use `chaincode.<method>` to call chaincode
+- use `chaincode.<method>` to call chaincode, reference : [https://github.com/IBM-Blockchain/learn-chaincode](https://github.com/IBM-Blockchain/learn-chaincode)
 
 #### Part2
 - [https://github.com/PhyrexTsai/marbles/blob/master/utils/ws_part2.js](https://github.com/PhyrexTsai/marbles/blob/master/utils/ws_part2.js)
-- use `chaincode.<method>` to call chaincode
+- use `chaincode.<method>` to call chaincode, reference : [https://github.com/IBM-Blockchain/learn-chaincode](https://github.com/IBM-Blockchain/learn-chaincode)
 
 ### routes
 - [marbles/routes](https://github.com/IBM-Blockchain/marbles/tree/master/routes)
@@ -47,8 +47,6 @@ Marbles is an IBM Chaincode example about simple transaction between two parties
 ### views
 - [marbles/views](https://github.com/IBM-Blockchain/marbles/tree/master/views) 
 - Handle all the views on this website.
-
-### app.js
 
 
 ## Reference
